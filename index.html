@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVF Homes - Premium Real Estate Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+   
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="scroll-progress"></div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SVF Homes</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#innovations">Innovations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Dream Home Awaits</h1>
+            <p>Experience premium living with SVF Homes - Where innovation meets luxury in every square foot</p>
+            <a href="#properties" class="cta-button">
+                🏡 Explore Properties
+            </a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose SVF Homes</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🏗️</span>
+                    <h3>Premium Construction</h3>
+                    <p>Built with the finest materials and cutting-edge construction techniques to ensure durability and quality that lasts generations.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🌍</span>
+                    <h3>Prime Locations</h3>
+                    <p>Strategically located properties in Chennai's most sought-after neighborhoods with excellent connectivity and amenities.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">💎</span>
+                    <h3>Luxury Amenities</h3>
+                    <p>World-class amenities including swimming pools, gyms, landscaped gardens, and 24/7 security for a premium lifestyle.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🤝</span>
+                    <h3>Trusted Legacy</h3>
+                    <p>9+ years of experience in delivering quality homes with transparent processes and customer-centric approach.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">💰</span>
+                    <h3>Smart Investment</h3>
+                    <p>Properties designed for maximum appreciation potential with excellent ROI and flexible payment options.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🏡</span>
+                    <h3>Customization</h3>
+                    <p>Personalize your space with our interior design services and customization options to match your lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="property-showcase">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Featured Properties Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-progress"></div>
+                <div class="gallery-controls">
+                    <button class="play-pause-btn" onclick="toggleAutoPlay()">⏸️</button>
+                </div>
+                <div class="slide-counter">
+                    <span id="current-slide">1</span> / <span id="total-slides">3</span>
+                </div>
+                
+                <div class="gallery-wrapper" id="gallery-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="gallery-slide">
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img1.jpg" width="700px"></div>
+                            <div class="property-info">
+                                <h3>SVF Luxury Apartments</h3>
+                                <div class="property-price">₹21,00,000 - ₹45,00,000</div>
+                                <div class="property-features">
+                                    <span>1-3 BHK</span>
+                                    <span>Ambattur</span>
+                                    <span>Ready to Move</span>
+                                </div>
+                                <p>Premium apartments with modern amenities, spacious layouts, and excellent connectivity to major IT hubs.</p>
+                            </div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img2.webp"></div>
+                            <div class="property-info">
+                                <h3>SVF Green Villas</h3>
+                                <div class="property-price">₹65,00,000 - ₹1,20,00,000</div>
+                                <div class="property-features">
+                                    <span>3-4 BHK</span>
+                                    <span>ECR Road</span>
+                                    <span>Under Construction</span>
+                                </div>
+                                <p>Independent villas surrounded by lush greenery, perfect for families seeking privacy and luxury.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="gallery-slide">
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img3.avif" ></div>
+                            <div class="property-info">
+                                <h3>SVF Commercial Spaces</h3>
+                                <div class="property-price">₹35,00,000 - ₹75,00,000</div>
+                                <div class="property-features">
+                                    <span>Office</span>
+                                    <span>Retail</span>
+                                    <span>IT Corridor</span>
+                                </div>
+                                <p>Prime commercial real estate opportunities in Chennai's growing business districts.</p>
+                            </div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img4.avif"></div>
+                            <div class="property-info">
+                                <h3>SVF Premium Penthouses</h3>
+                                <div class="property-price">₹1,25,00,000 - ₹2,50,00,000</div>
+                                <div class="property-features">
+                                    <span>4-5 BHK</span>
+                                    <span>City Center</span>
+                                    <span>Luxury</span>
+                                </div>
+                                <p>Exclusive penthouses with panoramic city views, private terraces, and world-class amenities.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="gallery-slide">
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img5.jpeg" width="600px"></div>
+                            <div class="property-info">
+                                <h3>SVF Eco Homes</h3>
+                                <div class="property-price">₹28,00,000 - ₹55,00,000</div>
+                                <div class="property-features">
+                                    <span>2-3 BHK</span>
+                                    <span>Green Building</span>
+                                    <span>Sustainable</span>
+                                </div>
+                                <p>Eco-friendly homes with solar panels, rainwater harvesting, and sustainable building materials.</p>
+                            </div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-image"><img src="images/img6.webp"></div>
+                            <div class="property-info">
+                                <h3>SVF Beachfront Villas</h3>
+                                <div class="property-price">₹1,50,00,000 - ₹3,00,00,000</div>
+                                <div class="property-features">
+                                    <span>4-6 BHK</span>
+                                    <span>Beach Access</span>
+                                    <span>Ultra Luxury</span>
+                                </div>
+                                <p>Exclusive beachfront properties with private beach access, infinity pools, and stunning ocean views.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="gallery-arrow prev" onclick="previousSlide()">❮</button>
+                <button class="gallery-arrow next" onclick="nextSlide()">❯</button>
+                
+                <div class="gallery-nav">
+                    <span class="gallery-dot active" onclick="currentSlide(1)"></span>
+                    <span class="gallery-dot" onclick="currentSlide(2)"></span>
+                    <span class="gallery-dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="innovations" class="innovation">
+        <div class="container">
+            <h2 class="section-title">Innovation & Technology</h2>
+            <div class="innovation-grid">
+                <div class="innovation-item fade-in">
+                    <div class="innovation-icon">🤖</div>
+                    <h3>Smart Home Integration</h3>
+                    <p>IoT-enabled homes with voice control, automated lighting, climate control, and security systems.</p>
+                </div>
+                <div class="innovation-item fade-in">
+                    <div class="innovation-icon">🌱</div>
+                    <h3>Sustainable Design</h3>
+                    <p>Eco-friendly construction with solar panels, rainwater harvesting, and energy-efficient systems.</p>
+                </div>
+                <div class="innovation-item fade-in">
+                    <div class="innovation-icon">📱</div>
+                    <h3>Digital Experience</h3>
+                    <p>Virtual property tours, AR visualization, and digital documentation for seamless transactions.</p>
+                </div>
+                <div class="innovation-item fade-in">
+                    <div class="innovation-icon">🔧</div>
+                    <h3>Modern Construction Tech</h3>
+                    <p>Advanced construction techniques including pre-fabricated components and 3D modeling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive-demo">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">EMI Calculator</h2>
+            <div class="demo-container">
+                <p>Calculate your monthly EMI and plan your dream home investment</p>
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Loan Amount (₹)</label>
+                        <input type="number" id="loanAmount" placeholder="e.g., 2500000">
+                    </div>
+                    <div class="input-group">
+                        <label>Interest Rate (% per annum)</label>
+                        <input type="number" id="interestRate" placeholder="e.g., 8.5" step="0.1">
+                    </div>
+                    <div class="input-group">
+                        <label>Loan Tenure (Years)</label>
+                        <input type="number" id="loanTenure" placeholder="e.g., 20">
+                    </div>
+                    <button class="calculate-btn" onclick="calculateEMI()">Calculate EMI</button>
+                    <div id="result" class="result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>Ambattur, Chennai<br>Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+91 98765 43210<br>+91 87654 32109</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">✉️</div>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>info@svfhomes.com<br>sales@svfhomes.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SVF Homes</h3>
+                <p>Building dreams, creating lifestyles. Your trusted partner in premium real estate.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="#home" style="color: #ccc; text-decoration: none; margin: 0.5rem 0; display: block;">Home</a></li>
+                    <li><a href="#properties" style="color: #ccc; text-decoration: none; margin: 0.5rem 0; display: block;">Properties</a></li>
+                    <li><a href="#features" style="color: #ccc; text-decoration: none; margin: 0.5rem 0; display: block;">Features</a></li>
+                    <li><a href="#contact" style="color: #ccc; text-decoration: none; margin: 0.5rem 0; display: block;">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="color: #ccc; margin: 0.5rem 0;">Property Development</li>
+                    <li style="color: #ccc; margin: 0.5rem 0;">Real Estate Consultation</li>
+                    <li style="color: #ccc; margin: 0.5rem 0;">Interior Design</li>
+                    <li style="color: #ccc; margin: 0.5rem 0;">Property Management</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p style="color: #ccc;">📍 Ambattur, Chennai</p>
+                <p style="color: #ccc;">📞 +91 98765 43210</p>
+                <p style="color: #ccc;">✉️ info@svfhomes.com</p>
+                <p style="color: #ccc;">🕒 Mon - Sat: 9AM - 7PM</p>
+            </div>
+        </div>
+        <div style="border-top: 1px solid #333; margin-top: 2rem; padding-top: 2rem;">
+            <p>&copy; 2025 SVF Homes. All rights reserved. | Designed with ❤️ for Premium Living</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
